@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saladas no Pote + Molhos Irresistíveis | 60 receitas</title>
+<meta name="description" content="60 receitas de saladas no pote com molhos, para ter salada pronta na geladeira por 7 dias sem murchar.">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Poppins:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#516927;--verde-esc:#3e5219;--salvia:#C9CFAE;--creme:#FFF8EC;--texto:#2b2b2b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,Poppins,system-ui,sans-serif;color:var(--texto);background:var(--salvia);line-height:1.45}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none}
+.wrap{max-width:460px;margin:0 auto;padding:0 18px}
+section{padding:34px 0}
+.creme{background:var(--creme)}
+.btn{display:block;text-align:center;background:var(--verde);color:#fff;font:700 15px Poppins,sans-serif;text-transform:uppercase;letter-spacing:.3px;padding:15px 12px;border-radius:6px;margin:22px auto 0;box-shadow:0 6px 16px rgba(62,82,25,.3)}
+.btn:hover{background:var(--verde-esc)}
+h2{font:500 19px Sora,sans-serif;text-align:center;text-transform:uppercase;line-height:1.25;color:#333}
+h2 b{font-weight:800;display:block}
+/* topo */
+.logo{text-align:center;padding-top:10px}
+.logo .s{font:56px/0.9 Pacifico,cursive;color:var(--verde)}
+.logo .p{display:inline-block;font:800 40px/1 Sora,sans-serif;color:#fff;background:var(--verde);padding:2px 12px 6px;border-radius:6px;transform:rotate(-2deg);margin-top:4px}
+.logo .m{font:400 18px Pacifico,cursive;color:var(--verde);margin-left:4px}
+.sub{text-align:center;font-size:15px;margin:18px auto 0;max-width:340px}
+.sub b{font-weight:800}
+.hero-img{margin:22px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+/* lista */
+.lista{list-style:none;margin:18px auto 0;max-width:300px}
+.lista li{display:flex;align-items:center;gap:10px;font-size:14px;margin:9px 0}
+.lista li:before{content:"✓";flex:none;width:18px;height:18px;border-radius:50%;background:var(--verde);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
+.geladeira{position:relative;margin-top:22px;border-radius:12px;overflow:hidden}
+.geladeira .t{position:absolute;color:#fff;font:600 12px/1.25 Sora;text-shadow:0 2px 6px rgba(0,0,0,.8);max-width:120px}
+/* cards */
+.card{background:var(--creme);border-radius:12px;overflow:hidden;margin-top:18px;box-shadow:0 6px 18px rgba(0,0,0,.1);text-align:center}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card h3{font:500 15px Sora;text-transform:uppercase;margin:16px 12px 8px;color:#333}
+.card p{font-size:12.5px;color:#555;margin:2px 0}
+.card .pad{padding-bottom:16px}
+/* galeria */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.gal img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
+/* video */
+.video{margin:18px auto 0;max-width:300px;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.video video{width:100%;height:100%;object-fit:cover}
+/* bonus */
+.bonus{background:#fff;border-radius:12px;overflow:hidden;margin-top:18px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.bonus img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.bonus .n{font:800 13px Sora;color:var(--verde);margin-top:14px}
+.bonus h3{font:700 18px Sora;margin-top:4px}
+.bonus .q{font-size:13px;color:#555}
+.bonus .preco{font:700 14px Sora;margin:8px 0 16px}
+.bonus .preco s{color:#999;font-weight:400}
+.bonus .preco b{color:var(--verde)}
+/* dores */
+.dores{list-style:none;margin:18px auto 0;max-width:320px}
+.dores li{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin:10px 0}
+.dores li:before{content:"✕";flex:none;width:18px;height:18px;border-radius:50%;background:#c0392b;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+/* oferta */
+.oferta{background:#fff;border:3px solid var(--verde);border-radius:14px;padding:22px 18px;margin-top:18px;text-align:center}
+.oferta h3{font:800 18px/1.25 Sora;color:var(--verde);text-transform:uppercase}
+.oferta ul{list-style:none;margin:14px 0;text-align:left;display:inline-block}
+.oferta li{font-size:14px;margin:6px 0;font-weight:600}
+.oferta .de{color:#888;font-size:14px;margin-top:8px}
+.oferta .de s{color:#c0392b}
+.oferta .parc{font:800 30px Sora;color:var(--verde);margin-top:4px}
+.oferta .vista{font:700 15px Sora;margin-top:4px}
+.oferta .exp{font:800 13px Sora;color:#c0392b;margin-top:12px;letter-spacing:.5px}
+.selos{display:flex;justify-content:center;gap:14px;margin-top:12px;font-size:11px;color:#555}
+/* autora */
+.autora{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;margin-top:16px}
+.autora img{border-radius:50%;aspect-ratio:1/1;object-fit:cover;border:4px solid var(--verde)}
+.autora p{font-size:13.5px}
+/* faq */
+details{background:#fff;border-radius:10px;margin:10px 0;box-shadow:0 3px 10px rgba(0,0,0,.06)}
+summary{list-style:none;cursor:pointer;padding:14px 16px;font:600 14px Sora;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--verde);font-weight:800}
+details[open] summary:after{content:"–"}
+details p,details ul{padding:0 16px 14px;font-size:13.5px;color:#444}
+details ul{padding-left:34px}
+footer{text-align:center;font-size:12px;color:#555;padding:26px 0 40px}
+</style>
+</head>
+<body>
+
+<section>
+  <div class="wrap">
+    <div class="logo"><div class="s">saladas</div><span class="p">no pote</span><span class="m">+molhos</span></div>
+    <p class="sub"><b>60 RECEITAS</b> para você fazer na sua casa e nunca mais ficar sem salada pronta na geladeira, 7 dias sem murchar!</p>
+    <div class="hero-img"><img src="img/hero.webp" width="800" height="1200" alt="Salada no pote"></div>
+    <a class="btn" href="#oferta">Quero as receitas!</a>
+  </div>
+</section>
+
+<section class="creme">
+  <div class="wrap">
+    <h2>O que você <b>vai encontrar:</b></h2>
+    <ul class="lista">
+      <li>Funciona com qualquer pote</li><li>60 saladas deliciosas</li><li>Molhos irresistíveis</li><li>O segredo das camadas</li>
+      <li>Conservação de 7 dias</li><li>Prontas em 30 minutos</li><li>Passo a passo de preparo</li>
+    </ul>
+    <div class="geladeira"><img src="img/geladeira.webp" width="800" height="1200" alt="Saladas na geladeira" loading="lazy">
+      <span class="t" style="left:14px;top:16px">Ordem de montagem que conserva fresca</span>
+      <span class="t" style="right:14px;top:16px;text-align:right">Tenha sempre pronta na geladeira</span>
+      <span class="t" style="left:14px;top:46%">7 dias sem murchar</span>
+      <span class="t" style="left:14px;bottom:16px">30 minutos para preparar saladas para 7 dias</span>
+    </div>
+    <a class="btn" href="#oferta">Quero as receitas!</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Algumas saladas <b>que irá prender:</b></h2>
+    <div class="card"><img src="img/c_refrescante.webp" alt="Salada refrescante" loading="lazy"><div class="pad"><h3>Salada refrescante<br>+ molho cítrico</h3><p>Conservação: 7 dias</p><p>Calorias: 100 kcal</p></div></div>
+    <div class="card"><img src="img/c_caprese.webp" alt="Salada caprese" loading="lazy"><div class="pad"><h3>Salada caprese</h3><p>Conservação: 7 dias</p><p>Calorias: 120 kcal</p></div></div>
+    <div class="card"><img src="img/c_caesar.webp" alt="Salada caesar" loading="lazy"><div class="pad"><h3>Salada caesar<br>+ molho original</h3><p>Conservação: 7 dias</p><p>Calorias: 115 kcal</p></div></div>
+    <a class="btn" href="#oferta">Quero as receitas!</a>
+    <div class="card"><img src="img/c_bigmac.webp" alt="Salada big mac" loading="lazy"><div class="pad"><h3>Salada big mac<br>+ molho especial</h3><p>Conservação: 7 dias</p><p>Calorias: 180 kcal</p></div></div>
+    <div class="card"><img src="img/c_mediterranea.webp" alt="Salada mediterrânea" loading="lazy"><div class="pad"><h3>Salada mediterrânea<br>+ molho agridoce</h3><p>Conservação: 7 dias</p><p>Calorias: 120 kcal</p></div></div>
+    <div class="card"><img src="img/c_toscana.webp" alt="Salada toscana" loading="lazy"><div class="pad"><h3>Salada toscana<br>+ molho siciliano</h3><p>Conservação: 7 dias</p><p>Calorias: 130 kcal</p></div></div>
+    <div class="card"><img src="img/c_rustica.webp" alt="Salada rústica" loading="lazy"><div class="pad"><h3>Salada rústica<br>+ mostarda e mel</h3><p>Conservação: 7 dias</p><p>Calorias: 160 kcal</p></div></div>
+    <a class="btn" href="#oferta">Quero as receitas!</a>
+  </div>
+</section>
+
+<section class="creme">
+  <div class="wrap">
+    <h2>Frescor no <b style="display:inline">prato</b> + molhos irresistíveis</h2>
+    <div class="gal">
+      <img src="img/g1.webp" alt="" loading="lazy"><img src="img/g2.webp" alt="" loading="lazy"><img src="img/g3.webp" alt="" loading="lazy">
+      <img src="img/g4.webp" alt="" loading="lazy"><img src="img/g5.webp" alt="" loading="lazy"><img src="img/g6.webp" alt="" loading="lazy">
+    </div>
+    <a class="btn" href="#oferta">Quero as receitas!</a>
+  </div>
+</section>
+
+<section id="previa" style="display:none">
+  <div class="wrap">
+    <h2>Assista a prévia <b>da aula 1:</b></h2>
+    <div class="video"><video src="video/previa.mp4" controls playsinline preload="metadata"></video></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Receba ainda <b>+ 3 bônus exclusivos:</b></h2>
+    <div class="bonus"><img src="img/b_smoothie.webp" alt="Smoothies detox" loading="lazy"><div class="n">BÔNUS 1:</div><h3>SMOOTHIES DETOX</h3><div class="q">20 RECEITAS</div><div class="preco"><s>R$29,90</s> <b>HOJE É GRÁTIS!</b></div></div>
+    <div class="bonus"><img src="img/b_shots.webp" alt="Shots matinais" loading="lazy"><div class="n">BÔNUS 2:</div><h3>SHOTS MATINAIS</h3><div class="q">5 RECEITAS</div><div class="preco"><s>R$29,90</s> <b>HOJE É GRÁTIS!</b></div></div>
+    <div class="bonus"><img src="img/b_aguas.webp" alt="Águas saborizadas" loading="lazy"><div class="n">BÔNUS 3:</div><h3>ÁGUAS SABORIZADAS</h3><div class="q">15 RECEITAS</div><div class="preco"><s>R$29,90</s> <b>HOJE É GRÁTIS!</b></div></div>
+    <a class="btn" href="#oferta">Quero as receitas!</a>
+  </div>
+</section>
+
+<section class="creme">
+  <div class="wrap">
+    <h2>Isso acontece <b>com você?</b></h2>
+    <ul class="dores">
+      <li>Preguiça de lavar e cortar salada todo dia.</li>
+      <li>Joga salada fora antes de conseguir usar.</li>
+      <li>Deixa de comer salada alguns dias da semana.</li>
+      <li>Cansou de alface e tomate.</li>
+      <li>Já come saudável, mas falha na salada.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="oferta">
+  <div class="wrap">
+    <h2>Então você <b>precisa disso:</b></h2>
+    <div class="oferta">
+      <h3>Saladas no pote + molhos irresistíveis</h3>
+      <ul>
+        <li>+ 60 receitas de saladas</li><li>+ Receitas de molhos</li><li>+ 20 receitas de smoothies</li>
+        <li>+ 5 receitas de shots matinais</li><li>+ 15 receitas de águas saborizadas</li>
+      </ul>
+      <div class="de">De <s>R$129,00</s> …</div>
+      <div class="parc">por 6x de R$5,66</div>
+      <div class="vista">OU R$29,90 À VISTA</div>
+      <a class="btn" href="https://checkout.wiven.com.br/checkout/cmx6exvvb0ghw01oihtbhayxm?offer=KAGFL4W">Comprar agora!</a>
+      <div class="exp">**OFERTA POR TEMPO LIMITADO**</div>
+      <div class="selos"><span>🔒 Compra segura</span><span>✓ 7 dias de garantia</span><span>⚡ Acesso imediato</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="creme">
+  <div class="wrap">
+    <h2>Saladas <b>no pote</b></h2>
+    <div class="autora"><img src="img/autora.webp" alt="" loading="lazy"><p>As receitas de Saladas no Pote e Molhos Irresistíveis fazem sucesso porque resolvem o dia a dia: você prepara uma vez e come bem a semana inteira. Reunimos as 60 melhores receitas em um único lugar para você fazer na sua casa.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Dúvidas <b>frequentes</b></h2>
+    <details><summary>Como recebo minhas receitas?</summary><p>Assim que o pagamento for confirmado, você recebe acesso imediato por e-mail com todas as 60 receitas de saladas, os molhos irresistíveis e todos os bônus. Tudo disponível para você baixar e começar a usar no mesmo instante. Sem espera, sem burocracia. Qualquer dúvida, é só responder o e-mail da sua compra que a gente te ajuda rapidinho.</p></details>
+    <details><summary>O curso tem garantia?</summary><p>Sim! Você tem 7 dias de garantia incondicional para testar as receitas. Se não gostar por qualquer motivo, é só pedir o reembolso e devolvemos 100% do valor investido. Simples assim.</p></details>
+    <details><summary>Preciso de potes especiais?</summary><p>Não precisa! Qualquer pote que você já tem em casa funciona perfeitamente. Pode ser de plástico, de vidro, grande ou pequeno. O importante é que feche bem para manter a salada fresca. Nada de gastar dinheiro extra com equipamento.</p></details>
+    <details><summary>As receitas incluem os molhos?</summary><p>Com certeza! Todas as 60 receitas já vêm com molhos específicos e deliciosos. São molhos caseiros, fáceis de fazer e que transformam completamente o sabor da salada. Você nunca mais vai precisar comprar aqueles molhos industrializados caros e cheios de conservantes.</p></details>
+    <details><summary>Quanto tempo dura a salada no pote na geladeira?</summary><p>Quando montada corretamente seguindo o método das camadas, a salada dura de 5 a 7 dias fresquinha na geladeira. Isso significa que você prepara tudo no domingo e tem almoço ou jantar saudável pronto a semana toda. Zero desperdício, zero trabalho diário.</p></details>
+    <details><summary>Posso montar a salada toda de uma vez no fim de semana para a semana inteira?</summary><p>Sim, esse é exatamente o método que as receitas ensinam! Dá para preparar no sábado ou domingo as saladas da semana inteira em cerca de 30 minutos. É muito mais prático do que ter que picar, lavar e montar salada todo dia. Você ganha tempo, economiza energia e nunca fica sem opção saudável na correria.</p></details>
+    <details><summary>Posso vender saladas no pote? Quanto posso cobrar?</summary><p>Pode sim! Dá para usar as receitas para vender e gerar renda extra. Dependendo da sua região e dos ingredientes, saladas no pote são vendidas entre R$ 11 e R$ 16 por pote (às vezes até mais, dependendo do tamanho e incrementos). É uma forma inteligente de transformar conhecimento em lucro.</p></details>
+    <details><summary>As receitas são fáceis de fazer?</summary><p>Super fáceis! Todas as receitas têm instruções claras e passo a passo simples. Não precisa ser expert na cozinha. Se você sabe picar, misturar e temperar, você consegue fazer. As receitas foram pensadas justamente para quem tem rotina corrida e não quer complicação.</p></details>
+    <details><summary>Os ingredientes são fáceis de encontrar?</summary><p>Sim! Todas as receitas usam ingredientes simples e acessíveis que você encontra em qualquer supermercado, feira ou sacolão. Nada de ingredientes exóticos ou caros que você nunca ouviu falar. Comida de verdade, com ingredientes de verdade.</p></details>
+    <details><summary>Preciso ter balança ou utensílios específicos?</summary><p>Não precisa de nada disso. Você só precisa de:</p><ul><li>Potes (os que você já tem em casa)</li><li>Colheres</li><li>Uma faca</li><li>Uma tábua de corte</li></ul><p>É isso. Nada de balança de precisão, processador, Air Fryer ou qualquer outro equipamento caro. Simplicidade total.</p></details>
+    <a class="btn" href="#oferta">Quero as receitas!</a>
+  </div>
+</section>
+
+<footer>© 2026 Saladas no Pote. Todos os direitos reservados.</footer>
+
+<script>
+  // Mostra a prévia só quando existir o vídeo
+  (function(){var v=document.querySelector('#previa video');fetch(v.getAttribute('src'),{method:'HEAD'}).then(function(r){if(r.ok)document.getElementById('previa').style.display='block';}).catch(function(){});})();
+  // Repassa as UTMs do anúncio para o checkout
+  (function(){var q=location.search.replace(/^\?/,'');if(q)document.querySelectorAll('a[href*="checkout.wiven.com.br"]').forEach(function(a){a.href+=(a.href.indexOf('?')<0?'?':'&')+q;});})();
+</script>
+<script src="rastreio.js" defer></script>
+</body>
+</html>
