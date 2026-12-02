@@ -1,10 +1,10 @@
-// Pixel da Meta da página do Saladas no Pote + Molhos (GitHub Pages).
+// Pixel próprio do Saladas no Pote (2567180430430800). Nunca misturar com pixel de outra oferta.
 // Aqui saem PageView, ViewContent e AddToCart (clique no botão de compra).
 // InitiateCheckout e Purchase saem da Wiven, no mesmo pixel, para não contar em dobro.
 // Página estática: não tem servidor, então a API de Conversões das compras fica com a Wiven.
 (function () {
   var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname); // prévia: não manda nada
-  var PIXEL = "2203883916899528";
+  var PIXEL = "2567180430430800";
   var PRODUTO = {
     content_name: "Saladas no Pote + Molhos",
     content_ids: ["saladas-no-pote"],
